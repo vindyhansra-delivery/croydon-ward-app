@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T12:16:03.830519+00:00",
+    "generated_at": "2026-11-28T18:15:30.278800+00:00",
     "version": 1,
     "schema": "ward-signals-v1",
     "sources": [
@@ -218,6 +218,12 @@
       "reddit": [],
       "news": [
         {
+          "title": "David Lashmar, founder of Beanos record store, has died",
+          "url": "https://insidecroydon.com/2026/11/28/david-lashmar-founder-of-beanos-record-store-has-died/",
+          "date": "2026-11-28T14:21:09+00:00",
+          "publisher": "Inside Croydon"
+        },
+        {
           "title": "Superdrug switch pharmacy from Whitgift Centre to Centrale",
           "url": "https://insidecroydon.com/2026/11/24/superdrug-switch-pharmacy-from-whitgift-centre-to-centrale/",
           "date": "2026-11-24T13:41:16+00:00",
@@ -316,12 +322,6 @@
           "title": "Cars are regularly parked on the corner of acacia Road on double yellows and pavement, 9th November",
           "url": "https://www.fixmystreet.com/report/10348607",
           "date": "2026-11-09T14:40:00+00:00",
-          "category": null
-        },
-        {
-          "title": "Massive tags, 29th October",
-          "url": "https://www.fixmystreet.com/report/10303175",
-          "date": "2026-10-29T13:04:48+00:00",
           "category": null
         }
       ],
@@ -450,12 +450,6 @@
           "url": "https://www.fixmystreet.com/report/10417093",
           "date": "2026-11-25T13:30:47+00:00",
           "category": null
-        },
-        {
-          "title": "Dumped Barnard Marcus For Sale Banner in Rosemont Court Flats Car Park, CR8 2QG, 29th October",
-          "url": "https://www.fixmystreet.com/report/10304433",
-          "date": "2026-10-29T16:41:47+00:00",
-          "category": null
         }
       ],
       "reddit": [],
@@ -506,12 +500,6 @@
           "title": "Croydon ‘wins’ the World Cup with Selhurst a 2035 venue",
           "url": "https://insidecroydon.com/2026/11/23/croydon-wins-the-world-cup-with-selhurst-a-2035-venue/",
           "date": "2026-11-23T16:45:46+00:00",
-          "publisher": "Inside Croydon"
-        },
-        {
-          "title": "Minister commits to step-free access at Norwood Junction",
-          "url": "https://insidecroydon.com/2026/11/20/minister-commits-to-step-free-access-at-norwood-junction/",
-          "date": "2026-11-20T11:17:12+00:00",
           "publisher": "Inside Croydon"
         }
       ]
@@ -732,7 +720,14 @@
     "Waddon": {
       "fixmystreet": [],
       "reddit": [],
-      "news": []
+      "news": [
+        {
+          "title": "Perry’s cuts are killing off Croydon’s Sunday parks football",
+          "url": "https://insidecroydon.com/2026/11/28/perrys-cuts-are-killing-off-croydons-sunday-parks-football/",
+          "date": "2026-11-28T13:18:26+00:00",
+          "publisher": "Inside Croydon"
+        }
+      ]
     },
     "West Thornton": {
       "fixmystreet": [
