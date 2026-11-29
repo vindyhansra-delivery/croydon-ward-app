@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T06:19:26.080691+00:00",
+    "generated_at": "2026-11-29T12:17:16.671211+00:00",
     "version": 1,
     "schema": "ward-signals-v1",
     "sources": [
@@ -218,6 +218,12 @@
       "reddit": [],
       "news": [
         {
+          "title": "Handel’s Messiah, Croydon Philharmonic Choir, Sat Dec 19",
+          "url": "https://insidecroydon.com/2026/11/29/handels-messiah-croydon-philharmonic-choir-sat-dec-19-3/",
+          "date": "2026-11-29T10:20:48+00:00",
+          "publisher": "Inside Croydon"
+        },
+        {
           "title": "David Lashmar, founder of Beanos record store, has died",
           "url": "https://insidecroydon.com/2026/11/28/david-lashmar-founder-of-beanos-record-store-has-died/",
           "date": "2026-11-28T14:21:09+00:00",
@@ -233,12 +239,6 @@
           "title": "Perry subject to formal complaint over his illegal parking",
           "url": "https://insidecroydon.com/2026/11/21/perry-subject-to-formal-complaint-over-his-illegal-parking/",
           "date": "2026-11-21T15:07:49+00:00",
-          "publisher": "Inside Croydon"
-        },
-        {
-          "title": "Dublin up! Strutt and White win prize tickets for the Messiah",
-          "url": "https://insidecroydon.com/2026/11/20/dublin-up-strutt-and-white-win-prize-tickets-for-the-messiah/",
-          "date": "2026-11-20T14:54:59+00:00",
           "publisher": "Inside Croydon"
         }
       ]
@@ -453,14 +453,7 @@
         }
       ],
       "reddit": [],
-      "news": [
-        {
-          "title": "Walk and Talk Riddlesdown, weekly every Sunday from 9am",
-          "url": "https://insidecroydon.com/2026/11/21/walk-and-talk-riddlesdown-weekly-every-sunday-from-9am-4/",
-          "date": "2026-11-21T09:40:50+00:00",
-          "publisher": "Inside Croydon"
-        }
-      ]
+      "news": []
     },
     "Purley and Woodcote": {
       "fixmystreet": [
@@ -522,6 +515,12 @@
       "reddit": [],
       "news": [
         {
+          "title": "Carols and Christmas Cheer concert, Selsdon, Sun Dec 6",
+          "url": "https://insidecroydon.com/2026/11/29/carols-and-christmas-cheer-concert-selsdon-sun-dec-6/",
+          "date": "2026-11-29T11:34:03+00:00",
+          "publisher": "Inside Croydon"
+        },
+        {
           "title": "Christmas lights switch-on, Selsdon Village Club, Fri Nov 27",
           "url": "https://insidecroydon.com/2026/11/23/christmas-lights-switch-on-selsdon-village-club-fri-nov-27/",
           "date": "2026-11-23T09:15:29+00:00",
@@ -564,6 +563,12 @@
       ],
       "reddit": [],
       "news": [
+        {
+          "title": "Carols and Christmas Cheer concert, Selsdon, Sun Dec 6",
+          "url": "https://insidecroydon.com/2026/11/29/carols-and-christmas-cheer-concert-selsdon-sun-dec-6/",
+          "date": "2026-11-29T11:34:03+00:00",
+          "publisher": "Inside Croydon"
+        },
         {
           "title": "Christmas lights switch-on, Selsdon Village Club, Fri Nov 27",
           "url": "https://insidecroydon.com/2026/11/23/christmas-lights-switch-on-selsdon-village-club-fri-nov-27/",
@@ -614,12 +619,6 @@
           "title": "Dead bird on pathway, 3rd November",
           "url": "https://www.fixmystreet.com/report/10323541",
           "date": "2026-11-03T12:20:43+00:00",
-          "category": null
-        },
-        {
-          "title": "Tripping hazard, 30th October",
-          "url": "https://www.fixmystreet.com/report/10306642",
-          "date": "2026-10-30T09:57:00+00:00",
           "category": null
         }
       ],
