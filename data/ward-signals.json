@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T18:14:56.548280+00:00",
+    "generated_at": "2026-11-30T00:32:00.509244+00:00",
     "version": 1,
     "schema": "ward-signals-v1",
     "sources": [
@@ -14,7 +14,14 @@
   },
   "wards": {
     "Addiscombe East": {
-      "fixmystreet": [],
+      "fixmystreet": [
+        {
+          "title": "Light not working on cut through, 29th November",
+          "url": "https://www.fixmystreet.com/report/10432982",
+          "date": "2026-11-29T23:39:13+00:00",
+          "category": null
+        }
+      ],
       "reddit": [],
       "news": []
     },
