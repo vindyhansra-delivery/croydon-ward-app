@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T06:27:28.302013+00:00",
+    "generated_at": "2026-11-30T12:17:57.075210+00:00",
     "version": 1,
     "schema": "ward-signals-v1",
     "sources": [
@@ -248,12 +248,6 @@
           "url": "https://insidecroydon.com/2026/11/24/superdrug-switch-pharmacy-from-whitgift-centre-to-centrale/",
           "date": "2026-11-24T13:41:16+00:00",
           "publisher": "Inside Croydon"
-        },
-        {
-          "title": "Perry subject to formal complaint over his illegal parking",
-          "url": "https://insidecroydon.com/2026/11/21/perry-subject-to-formal-complaint-over-his-illegal-parking/",
-          "date": "2026-11-21T15:07:49+00:00",
-          "publisher": "Inside Croydon"
         }
       ]
     },
@@ -261,6 +255,12 @@
       "fixmystreet": [],
       "reddit": [],
       "news": [
+        {
+          "title": "Kenley community Carol Concert, Wattenden Arms, Tue Dec 22",
+          "url": "https://insidecroydon.com/2026/11/30/kenley-community-carol-concert-wattenden-arms-tue-dec-22-2/",
+          "date": "2026-11-30T09:43:48+00:00",
+          "publisher": "Inside Croydon"
+        },
         {
           "title": "Residents’ association close to closing for lack of volunteers",
           "url": "https://insidecroydon.com/2026/11/27/residents-association-close-to-closing-for-lack-of-volunteers/",
@@ -271,12 +271,6 @@
           "title": "Kenley community Carol Concert, Wattenden Arms, Tue Dec 22",
           "url": "https://insidecroydon.com/2026/11/24/kenley-community-carol-concert-wattenden-arms-tue-dec-22/",
           "date": "2026-11-24T10:02:55+00:00",
-          "publisher": "Inside Croydon"
-        },
-        {
-          "title": "10% money-off Christmas offer for iC readers at Cocoa Jones",
-          "url": "https://insidecroydon.com/2026/11/21/10-money-off-christmas-offer-for-ic-readers-at-cocoa-jones/",
-          "date": "2026-11-21T14:26:26+00:00",
           "publisher": "Inside Croydon"
         }
       ]
