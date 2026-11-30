@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T12:17:57.075210+00:00",
+    "generated_at": "2026-11-30T18:16:36.040585+00:00",
     "version": 1,
     "schema": "ward-signals-v1",
     "sources": [
@@ -527,12 +527,6 @@
           "url": "https://insidecroydon.com/2026/11/29/carols-and-christmas-cheer-concert-selsdon-sun-dec-6/",
           "date": "2026-11-29T11:34:03+00:00",
           "publisher": "Inside Croydon"
-        },
-        {
-          "title": "Christmas lights switch-on, Selsdon Village Club, Fri Nov 27",
-          "url": "https://insidecroydon.com/2026/11/23/christmas-lights-switch-on-selsdon-village-club-fri-nov-27/",
-          "date": "2026-11-23T09:15:29+00:00",
-          "publisher": "Inside Croydon"
         }
       ]
     },
@@ -563,12 +557,6 @@
           "title": "Carols and Christmas Cheer concert, Selsdon, Sun Dec 6",
           "url": "https://insidecroydon.com/2026/11/29/carols-and-christmas-cheer-concert-selsdon-sun-dec-6/",
           "date": "2026-11-29T11:34:03+00:00",
-          "publisher": "Inside Croydon"
-        },
-        {
-          "title": "Christmas lights switch-on, Selsdon Village Club, Fri Nov 27",
-          "url": "https://insidecroydon.com/2026/11/23/christmas-lights-switch-on-selsdon-village-club-fri-nov-27/",
-          "date": "2026-11-23T09:15:29+00:00",
           "publisher": "Inside Croydon"
         }
       ]
@@ -784,12 +772,6 @@
           "title": "Lorry load size fly tip, 1st November",
           "url": "https://www.fixmystreet.com/report/10315060",
           "date": "2026-11-01T16:14:29+00:00",
-          "category": null
-        },
-        {
-          "title": "Pot hole before speed bump causing cars to scrape pavement, 31st October",
-          "url": "https://www.fixmystreet.com/report/10311876",
-          "date": "2026-10-31T14:51:37+00:00",
           "category": null
         }
       ],
