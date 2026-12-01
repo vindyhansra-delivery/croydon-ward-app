@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T06:26:24.274889+00:00",
+    "generated_at": "2026-12-01T12:22:37.489414+00:00",
     "version": 1,
     "schema": "ward-signals-v1",
     "sources": [
@@ -175,12 +175,6 @@
           "url": "https://insidecroydon.com/2026/11/25/crystal-palace-conservation-area-is-all-lit-up-for-christmas/",
           "date": "2026-11-25T14:01:13+00:00",
           "publisher": "Inside Croydon"
-        },
-        {
-          "title": "Croydon ‘wins’ the World Cup with Selhurst a 2035 venue",
-          "url": "https://insidecroydon.com/2026/11/23/croydon-wins-the-world-cup-with-selhurst-a-2035-venue/",
-          "date": "2026-11-23T16:45:46+00:00",
-          "publisher": "Inside Croydon"
         }
       ]
     },
@@ -256,6 +250,12 @@
       "reddit": [],
       "news": [
         {
+          "title": "Get your Christmas chocolate from Cocoa Jones – 10% off!",
+          "url": "https://insidecroydon.com/2026/12/01/10-money-off-christmas-offer-for-ic-readers-at-cocoa-jones-2/",
+          "date": "2026-12-01T10:00:31+00:00",
+          "publisher": "Inside Croydon"
+        },
+        {
           "title": "Kenley community Carol Concert, Wattenden Arms, Tue Dec 22",
           "url": "https://insidecroydon.com/2026/11/30/kenley-community-carol-concert-wattenden-arms-tue-dec-22-2/",
           "date": "2026-11-30T09:43:48+00:00",
@@ -266,12 +266,6 @@
           "url": "https://insidecroydon.com/2026/11/27/residents-association-close-to-closing-for-lack-of-volunteers/",
           "date": "2026-11-27T11:22:03+00:00",
           "publisher": "Inside Croydon"
-        },
-        {
-          "title": "Kenley community Carol Concert, Wattenden Arms, Tue Dec 22",
-          "url": "https://insidecroydon.com/2026/11/24/kenley-community-carol-concert-wattenden-arms-tue-dec-22/",
-          "date": "2026-11-24T10:02:55+00:00",
-          "publisher": "Inside Croydon"
         }
       ]
     },
@@ -279,6 +273,12 @@
       "fixmystreet": [],
       "reddit": [],
       "news": [
+        {
+          "title": "Walton Green and Castle Hill transformed with 1,000 new trees",
+          "url": "https://insidecroydon.com/2026/12/01/walton-green-and-castle-hill-transformed-with-1000-new-trees/",
+          "date": "2026-12-01T12:15:56+00:00",
+          "publisher": "Inside Croydon"
+        },
         {
           "title": "New Addington launches crowdfunder to save their Carnival",
           "url": "https://insidecroydon.com/2026/11/24/new-addington-launches-crowdfunder-to-save-their-carnival/",
@@ -306,16 +306,16 @@
           "url": "https://www.fixmystreet.com/report/10346660",
           "date": "2026-11-09T10:03:41+00:00",
           "category": null
-        },
-        {
-          "title": "Noise pollution, large crowds, 1st November",
-          "url": "https://www.fixmystreet.com/report/10313116",
-          "date": "2026-11-01T06:59:00+00:00",
-          "category": null
         }
       ],
       "reddit": [],
       "news": [
+        {
+          "title": "Walton Green and Castle Hill transformed with 1,000 new trees",
+          "url": "https://insidecroydon.com/2026/12/01/walton-green-and-castle-hill-transformed-with-1000-new-trees/",
+          "date": "2026-12-01T12:15:56+00:00",
+          "publisher": "Inside Croydon"
+        },
         {
           "title": "New Addington launches crowdfunder to save their Carnival",
           "url": "https://insidecroydon.com/2026/11/24/new-addington-launches-crowdfunder-to-save-their-carnival/",
@@ -496,14 +496,7 @@
     "Selhurst": {
       "fixmystreet": [],
       "reddit": [],
-      "news": [
-        {
-          "title": "Croydon ‘wins’ the World Cup with Selhurst a 2035 venue",
-          "url": "https://insidecroydon.com/2026/11/23/croydon-wins-the-world-cup-with-selhurst-a-2035-venue/",
-          "date": "2026-11-23T16:45:46+00:00",
-          "publisher": "Inside Croydon"
-        }
-      ]
+      "news": []
     },
     "Selsdon Vale and Forestdale": {
       "fixmystreet": [
@@ -611,6 +604,12 @@
     },
     "South Croydon": {
       "fixmystreet": [
+        {
+          "title": "Damaged bollard, 1st December",
+          "url": "https://www.fixmystreet.com/report/10438468",
+          "date": "2026-12-01T08:23:33+00:00",
+          "category": null
+        },
         {
           "title": "School pick up time, 26th November",
           "url": "https://www.fixmystreet.com/report/10421930",
@@ -744,6 +743,12 @@
     },
     "Woodside": {
       "fixmystreet": [
+        {
+          "title": "Sunken drain on road gutter, 1st December",
+          "url": "https://www.fixmystreet.com/report/10439084",
+          "date": "2026-12-01T10:05:53+00:00",
+          "category": null
+        },
         {
           "title": "Car has been abandoned on the street, 22nd November",
           "url": "https://www.fixmystreet.com/report/10404754",
