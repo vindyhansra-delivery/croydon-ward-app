@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T18:16:36.040585+00:00",
+    "generated_at": "2026-12-01T00:40:09.627714+00:00",
     "version": 1,
     "schema": "ward-signals-v1",
     "sources": [
@@ -511,12 +511,6 @@
           "title": "Tree fallen blocking footpath and damaged fdncinv, 29th November",
           "url": "https://www.fixmystreet.com/report/10431227",
           "date": "2026-11-29T12:41:44+00:00",
-          "category": null
-        },
-        {
-          "title": "Not working, 31st October",
-          "url": "https://www.fixmystreet.com/report/10312844",
-          "date": "2026-10-31T21:28:24+00:00",
           "category": null
         }
       ],
