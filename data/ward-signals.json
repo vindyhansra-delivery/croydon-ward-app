@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T12:22:37.489414+00:00",
+    "generated_at": "2026-12-01T18:19:28.284182+00:00",
     "version": 1,
     "schema": "ward-signals-v1",
     "sources": [
@@ -326,6 +326,12 @@
     },
     "Norbury Park": {
       "fixmystreet": [
+        {
+          "title": "Leafs not clean, 1st December",
+          "url": "https://www.fixmystreet.com/report/10440707",
+          "date": "2026-12-01T14:10:49+00:00",
+          "category": null
+        },
         {
           "title": "Cars are regularly parked on the corner of acacia Road on double yellows and pavement, 9th November",
           "url": "https://www.fixmystreet.com/report/10348607",
@@ -765,12 +771,6 @@
           "title": "Flooding on footpath, 9th November",
           "url": "https://www.fixmystreet.com/report/10348156",
           "date": "2026-11-09T13:28:25+00:00",
-          "category": null
-        },
-        {
-          "title": "Lorry load size fly tip, 1st November",
-          "url": "https://www.fixmystreet.com/report/10315060",
-          "date": "2026-11-01T16:14:29+00:00",
           "category": null
         }
       ],
