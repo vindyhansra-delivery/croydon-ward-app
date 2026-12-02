@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T18:19:28.284182+00:00",
+    "generated_at": "2026-12-02T00:35:38.096731+00:00",
     "version": 1,
     "schema": "ward-signals-v1",
     "sources": [
@@ -535,12 +535,6 @@
           "title": "Road surface has crumbled away and leaving cracking and pot holes, 13th November",
           "url": "https://www.fixmystreet.com/report/10367561",
           "date": "2026-11-13T14:24:18+00:00",
-          "category": null
-        },
-        {
-          "title": "Feint road markings, 1st November",
-          "url": "https://www.fixmystreet.com/report/10316075",
-          "date": "2026-11-01T22:05:07+00:00",
           "category": null
         }
       ],
