@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T06:25:27.087057+00:00",
+    "generated_at": "2026-12-02T12:22:30.371286+00:00",
     "version": 1,
     "schema": "ward-signals-v1",
     "sources": [
@@ -108,6 +108,12 @@
     "Crystal Palace and Upper Norwood": {
       "fixmystreet": [
         {
+          "title": "Flytipped branches, 2nd December",
+          "url": "https://www.fixmystreet.com/report/10443304",
+          "date": "2026-12-02T09:58:59+00:00",
+          "category": null
+        },
+        {
           "title": "Pothole on Bedwardine Road near corner of Gatestone Road with water leak, 25th November",
           "url": "https://www.fixmystreet.com/report/10418962",
           "date": "2026-11-25T20:23:46+00:00",
@@ -159,12 +165,6 @@
           "title": "Flytipping, 2nd November",
           "url": "https://www.fixmystreet.com/report/10319272",
           "date": "2026-11-02T14:48:52+00:00",
-          "category": null
-        },
-        {
-          "title": "Missing man hole cover, 2nd November",
-          "url": "https://www.fixmystreet.com/report/10318865",
-          "date": "2026-11-02T13:51:17+00:00",
           "category": null
         }
       ],
@@ -278,12 +278,6 @@
           "url": "https://insidecroydon.com/2026/12/01/walton-green-and-castle-hill-transformed-with-1000-new-trees/",
           "date": "2026-12-01T12:15:56+00:00",
           "publisher": "Inside Croydon"
-        },
-        {
-          "title": "New Addington launches crowdfunder to save their Carnival",
-          "url": "https://insidecroydon.com/2026/11/24/new-addington-launches-crowdfunder-to-save-their-carnival/",
-          "date": "2026-11-24T12:11:36+00:00",
-          "publisher": "Inside Croydon"
         }
       ]
     },
@@ -314,12 +308,6 @@
           "title": "Walton Green and Castle Hill transformed with 1,000 new trees",
           "url": "https://insidecroydon.com/2026/12/01/walton-green-and-castle-hill-transformed-with-1000-new-trees/",
           "date": "2026-12-01T12:15:56+00:00",
-          "publisher": "Inside Croydon"
-        },
-        {
-          "title": "New Addington launches crowdfunder to save their Carnival",
-          "url": "https://insidecroydon.com/2026/11/24/new-addington-launches-crowdfunder-to-save-their-carnival/",
-          "date": "2026-11-24T12:11:36+00:00",
           "publisher": "Inside Croydon"
         }
       ]
@@ -516,6 +504,12 @@
       "reddit": [],
       "news": [
         {
+          "title": "CODA’s Christmas Cabaret at Selsdon Hall, Dec 18 and 19",
+          "url": "https://insidecroydon.com/2026/12/02/codas-christmas-cabaret-at-selsdon-hall-dec-18-and-19-2/",
+          "date": "2026-12-02T09:52:03+00:00",
+          "publisher": "Inside Croydon"
+        },
+        {
           "title": "Carols and Christmas Cheer concert, Selsdon, Sun Dec 6",
           "url": "https://insidecroydon.com/2026/11/29/carols-and-christmas-cheer-concert-selsdon-sun-dec-6/",
           "date": "2026-11-29T11:34:03+00:00",
@@ -540,6 +534,12 @@
       ],
       "reddit": [],
       "news": [
+        {
+          "title": "CODA’s Christmas Cabaret at Selsdon Hall, Dec 18 and 19",
+          "url": "https://insidecroydon.com/2026/12/02/codas-christmas-cabaret-at-selsdon-hall-dec-18-and-19-2/",
+          "date": "2026-12-02T09:52:03+00:00",
+          "publisher": "Inside Croydon"
+        },
         {
           "title": "Carols and Christmas Cheer concert, Selsdon, Sun Dec 6",
           "url": "https://insidecroydon.com/2026/11/29/carols-and-christmas-cheer-concert-selsdon-sun-dec-6/",
@@ -635,12 +635,6 @@
           "url": "https://insidecroydon.com/2026/11/27/perry-might-auction-closed-chicken-restaurant-going-cheap/",
           "date": "2026-11-27T16:17:10+00:00",
           "publisher": "Inside Croydon"
-        },
-        {
-          "title": "New Addington launches crowdfunder to save their Carnival",
-          "url": "https://insidecroydon.com/2026/11/24/new-addington-launches-crowdfunder-to-save-their-carnival/",
-          "date": "2026-11-24T12:11:36+00:00",
-          "publisher": "Inside Croydon"
         }
       ]
     },
@@ -672,14 +666,7 @@
         }
       ],
       "reddit": [],
-      "news": [
-        {
-          "title": "New Addington launches crowdfunder to save their Carnival",
-          "url": "https://insidecroydon.com/2026/11/24/new-addington-launches-crowdfunder-to-save-their-carnival/",
-          "date": "2026-11-24T12:11:36+00:00",
-          "publisher": "Inside Croydon"
-        }
-      ]
+      "news": []
     },
     "Waddon": {
       "fixmystreet": [],
